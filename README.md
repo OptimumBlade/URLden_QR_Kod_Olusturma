@@ -23,7 +23,7 @@ Bu proje, Python kullanarak metinleri veya URL'leri hızlıca QR koduna dönüş
 
 2\. Gerekli kütüphaneyi yükleyin:
 
-   `pip install -r requirements.txt`
+   `py -m pip install -r requirements.txt`
 
 3\. Uygulamayı çalıştırın:
 
